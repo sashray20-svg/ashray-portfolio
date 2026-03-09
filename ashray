@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dr. Ashray Bakraniya | Researcher & Author</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0;font-family:'Open Sans',sans-serif;background:#f5f7fb;color:#333}
+header{background:#0b3d91;color:white;padding:80px 20px;text-align:center}
+header h1{font-family:Montserrat;font-size:42px;margin:0}
+header p{font-size:20px;margin-top:10px}
+nav{background:#062a63;padding:10px;text-align:center}
+nav a{color:white;margin:0 15px;text-decoration:none;font-weight:600}
+section{padding:60px 10%;}
+.section-title{font-family:Montserrat;font-size:32px;margin-bottom:30px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:25px}
+.card{background:white;padding:25px;border-radius:10px;box-shadow:0 5px 15px rgba(0,0,0,0.08)}
+.timeline{border-left:3px solid #0b3d91;padding-left:20px}
+.timeline-item{margin-bottom:25px}
+footer{background:#0b3d91;color:white;text-align:center;padding:25px}
+button{background:#0b3d91;color:white;border:none;padding:12px 20px;border-radius:5px;font-weight:600;cursor:pointer}
+</style>
+</head>
+<body>
+
+<header>
+<h1>Dr. Ashray Bakraniya</h1>
+<p>Researcher | Author | Policy Professional</p>
+<p>Exploring Education, Technology, AI and Society</p>
+</header>
+
+<nav>
+<a href="#about">About</a>
+<a href="#research">Research</a>
+<a href="#books">Books</a>
+<a href="#experience">Experience</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+<h2 class="section-title">About</h2>
+<p>Dr. Ashray Bakraniya is an interdisciplinary researcher and author working at the intersection of education, rural development, public policy and emerging technologies. With more than 9 years of professional experience across government advisory, training ecosystems and education programs, his work focuses on improving learning outcomes and creating equitable opportunities through digital platforms and skill development.</p>
+</section>
+
+<section id="research">
+<h2 class="section-title">Research</h2>
+<div class="grid">
+<div class="card">
+<h3>Digital Platforms in Rural Secondary Schools</h3>
+<p>Survey based research studying how digital platforms enhance knowledge and learning outcomes in rural schools.</p>
+</div>
+<div class="card">
+<h3>Screen Time & Cognitive Development</h3>
+<p>Research examining the effects of reduced screen exposure among children aged 2–8 years and its impact on cognitive development.</p>
+</div>
+</div>
+</section>
+
+<section id="books">
+<h2 class="section-title">Books</h2>
+<div class="grid">
+<div class="card">
+<h3>WoMEN Make the MAN</h3>
+<p>Stories exploring how women influence identity, resilience and success in men's lives.</p>
+</div>
+<div class="card">
+<h3>Priyeshi – Lover</h3>
+<p>A romantic narrative exploring emotions, love and human connection.</p>
+</div>
+<div class="card">
+<h3>Human vs AI</h3>
+<p>A reflective exploration of the relationship between humanity and artificial intelligence.</p>
+</div>
+</div>
+</section>
+
+<section id="experience">
+<h2 class="section-title">Professional Experience</h2>
+<div class="timeline">
+<div class="timeline-item">
+<h3>Assistant Manager – Catalyst</h3>
+<p>Lend A Hand India | 2024 – Present</p>
+<p>Managing vocational education initiatives across Gujarat and supporting implementation of skill development programs in schools.</p>
+</div>
+<div class="timeline-item">
+<h3>Project Consultant</h3>
+<p>Ernst & Young | 2022 – 2024</p>
+<p>Worked with Government of Gujarat on policy research, rural industry development programs and artisan training ecosystem.</p>
+</div>
+<div class="timeline-item">
+<h3>Centre Manager</h3>
+<p>NIIT Foundation</p>
+<p>Managed digital literacy centre operations and trained hundreds of learners in IT and financial literacy.</p>
+</div>
+</div>
+</section>
+
+<section id="contact">
+<h2 class="section-title">Contact</h2>
+<p>Email: ashraygajjar96@gmail.com</p>
+<p>Phone: +91 82382 67856</p>
+<p>Location: Gandhinagar, Gujarat, India</p>
+<button onclick="window.location.href='mailto:ashraygajjar96@gmail.com'">Send Email</button>
+</section>
+
+<footer>
+<p>© 2026 Dr. Ashray Bakraniya | Personal Website</p>
+</footer>
+
+</body>
+</html>
